@@ -1,0 +1,51 @@
+ body {
+     height: 100vh;
+     background-color: darkgray;
+     margin-left: 30%;
+ }
+
+ #e1 {
+     border-radius: 7%;
+     border: 4px double;
+     height: 400px;
+     width: 300px;
+     padding: 30px;
+     flex-direction: row;
+     background-color: bisque;
+     justify-content: center;
+     align-items: center;
+     box-shadow: 45px 45px 10px gray;
+
+ }
+
+ #clear {
+     color: darkgray;
+     box-shadow: 5px 5px 10px saddlebrown;
+     cursor: pointer;
+ }
+
+ #do {
+     color: darkgray;
+     box-shadow: 5px 5px 10px saddlebrown;
+     cursor: pointer;
+ }
+
+ #string {
+     box-shadow: 5px 5px 10px black;
+
+ }
+
+ #box1,
+ #box2,
+ #box3,
+ #box4,
+ #box5,
+ #box6,
+ #box7,
+ #box8 {
+     border: 2px solid;
+     padding: 5px;
+     width: 200px;
+     align-items: center;
+     box-shadow: 4px 4px 10px black;
+ }
